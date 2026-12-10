@@ -1,17 +1,17 @@
 ---
 layout: default
 title: "Privacyverklaring"
-description: "Privacyverklaring van Hoveke overzicht, een interne toepassing van VME Residentie Hoveke."
+description: "Privacyverklaring van 't Hoveke overzicht, een interne toepassing van VME Residentie 't Hoveke."
 permalink: /privacy.html
 ---
 
-# Privacyverklaring "Hoveke overzicht"
+# Privacyverklaring "\'t Hoveke overzicht"
 
 Laatst bijgewerkt: 2026-12-10
 
 ## 1. Wie is verantwoordelijk?
 
-De verwerkingsverantwoordelijke is de Vereniging van Mede-Eigenaars (VME) Residentie Hoveke, handelend via haar syndicus.
+De verwerkingsverantwoordelijke is de Vereniging van Mede-Eigenaars (VME) Residentie \'t Hoveke, handelend via haar syndicus.
 
 Contact voor alle vragen over privacy: [residentiethoveke@gmail.com](mailto:residentiethoveke@gmail.com)
 
@@ -19,7 +19,7 @@ Er is geen functionaris voor gegevensbescherming aangesteld.
 
 ## 2. Over welke toepassing gaat het?
 
-"Hoveke overzicht" is een interne toepassing die uitsluitend door de syndicus wordt gebruikt voor de VME. De toepassing is niet publiek en niet bedoeld voor consumenten. Er zijn geen andere gebruikers, geen registratie, geen cookies en geen analysehulpmiddelen.
+&ldquo;\'t Hoveke overzicht" is een interne toepassing die uitsluitend door de syndicus wordt gebruikt voor de VME. De toepassing is niet publiek en niet bedoeld voor consumenten. Er zijn geen andere gebruikers, geen registratie, geen cookies en geen analysehulpmiddelen.
 
 De toepassing leest enkel gegevens. Ze kan geen betalingen of overschrijvingen uitvoeren.
 

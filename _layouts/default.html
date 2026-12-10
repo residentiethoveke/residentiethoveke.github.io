@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="kop">
-    <a class="merk" href="{{ '/index.html' | relative_url }}">VME Residentie Hoveke</a>
+    <a class="merk" href="{{ '/index.html' | relative_url }}">VME Residentie 't Hoveke</a>
     <nav class="menu" aria-label="Hoofdmenu">
       {% for item in site.data.menu %}
       <a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
@@ -23,7 +23,7 @@
   </main>
 
   <footer class="voet">
-    <p>VME Residentie Hoveke</p>
+    <p>VME Residentie 't Hoveke</p>
   </footer>
 </body>
 </html>

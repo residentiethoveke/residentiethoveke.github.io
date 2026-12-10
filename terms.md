@@ -1,17 +1,17 @@
 ---
 layout: default
 title: "Gebruiksvoorwaarden"
-description: "Gebruiksvoorwaarden van Hoveke overzicht, een interne toepassing van VME Residentie Hoveke."
+description: "Gebruiksvoorwaarden van 't Hoveke overzicht, een interne toepassing van VME Residentie 't Hoveke."
 permalink: /terms.html
 ---
 
-# Gebruiksvoorwaarden "Hoveke overzicht"
+# Gebruiksvoorwaarden "\'t Hoveke overzicht"
 
 Laatst bijgewerkt: 2026-12-10
 
-## 1. Wat is "Hoveke overzicht"?
+## 1. Wat is "\'t Hoveke overzicht"?
 
-Een interne toepassing van de Vereniging van Mede-Eigenaars (VME) Residentie Hoveke, die de syndicus gebruikt om de rekeninggegevens (saldo en transacties) van de VME te lezen voor het beheer van de vereniging.
+Een interne toepassing van de Vereniging van Mede-Eigenaars (VME) Residentie \'t Hoveke, die de syndicus gebruikt om de rekeninggegevens (saldo en transacties) van de VME te lezen voor het beheer van de vereniging.
 
 ## 2. Wie mag de toepassing gebruiken?
 
