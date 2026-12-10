@@ -1,0 +1,12 @@
+# Instellingen van de site. Alleen wat GitHub Pages standaard kent.
+title: VME Residentie Hoveke
+description: Privacyverklaring en gebruiksvoorwaarden van Hoveke overzicht, een interne toepassing van VME Residentie Hoveke.
+lang: nl
+markdown: kramdown
+url: https://residentiethoveke.github.io
+baseurl: ""
+
+# Bestanden die niet op de site mogen verschijnen
+exclude:
+  - README.md
+  - controle.py

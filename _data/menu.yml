@@ -1,0 +1,8 @@
+# Menu van de site. Een regel per pagina, in de volgorde van het menu.
+# url moet gelijk zijn aan de permalink in de pagina zelf.
+- title: Home
+  url: /index.html
+- title: Privacy
+  url: /privacy.html
+- title: Voorwaarden
+  url: /terms.html
